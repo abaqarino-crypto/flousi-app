@@ -1,0 +1,6 @@
+{
+  "name": "فلوسي",
+  "description": "تطبيق حسابات شخصية ومصاريف يومية بالمصري يشتغل أوفلاين من غير تسجيل دخول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
