@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/flousi-app/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
         manifest: {
-          id: '/',
+          id: '/flousi-app/',
           name: 'فلوسي - حساباتك الشخصية',
           short_name: 'فلوسي',
           description: 'سجّل مصاريفك في ثواني، تابع محافظك وكاش جيبك واللي ليك وعليك أوفلاين من غير تسجيل دخول.',
@@ -24,23 +25,23 @@ export default defineConfig(() => {
           background_color: '#F4F6F5',
           display: 'standalone',
           orientation: 'portrait-primary',
-          start_url: '/',
-          scope: '/',
+          start_url: '/flousi-app/',
+          scope: '/flousi-app/',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/flousi-app/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/flousi-app/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/flousi-app/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
